@@ -1,75 +1,83 @@
 # YouTube Ultimate Tools 🚀
 
-[![Greasy Fork](https://img.shields.io/greasyfork/v/576162?label=Greasy%20Fork&color=red)](https://greasyfork.org/scripts/576162)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![Greasy Fork](https://img.shields.io/greasyfork/v/576162?label=Greasy%20Fork&color=red&style=for-the-badge)](https://greasyfork.org/scripts/576162)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
+[![Stars](https://img.shields.io/github/stars/akari310/youtube-tools?style=for-the-badge)](https://github.com/akari310/youtube-tools)
 
-A powerful, modular, and glassmorphic userscript designed to enhance your experience on **YouTube** and **YouTube Music**.
-
----
-
-## ✨ Features
-
-### 📺 YouTube Features
-- **High-Quality Downloads**: MP4 (up to 4K/8K) and audio in MP3/FLAC.
-- **Return YouTube Dislikes**: Real-time dislike count synchronization.
-- **Cinema & Ambient Mode**: Enhanced visual experience with dynamic backgrounds.
-- **Picture-in-Picture & Screenshots**: Modern tools for modern viewers.
-- **Translate Comments**: Google Translate integration directly in the comment section.
-
-### 🎵 YouTube Music (YTM) Features
-- **Glassmorphic UI**: Beautifully redesigned interface with blur effects.
-- **Advanced Ambient Mode**: Dynamic aura based on album art colors.
-- **Nonstop Playback**: No more "Continue watching?" interruptions.
-- **Audio-only Mode**: Focus on the music, save bandwidth.
+A powerful, modular, and glassmorphic userscript designed to elevate your **YouTube** and **YouTube Music** experience with premium features and a modern aesthetic.
 
 ---
 
-## 🚀 Installation
+## 📸 Previews
 
-### Step 1: Install a Userscript Manager
+<div align="center">
+  <img src="assets/yt_preview.png" alt="YouTube Preview" width="45%">
+  <img src="assets/ytm_preview.png" alt="YouTube Music Preview" width="45%">
+  <p><i>Modern Glassmorphic UI & Advanced Features for YouTube & YT Music</i></p>
+</div>
+
+---
+
+## ✨ Key Features
+
+### 📺 YouTube Enhancements
+- **🚀 High-Quality Downloads**: Download videos up to **4K/8K** (MP4) and high-fidelity audio (MP3/FLAC).
+- **👎 Return YouTube Dislikes**: Restore the public dislike count with real-time synchronization.
+- **🎬 Cinema & Ambient Mode**: Immersive viewing with dynamic background lighting and glassmorphic panels.
+- **📱 Smart Tools**: Picture-in-Picture mode, instant screenshots, and floating controls.
+- **🌐 Comment Translator**: Translate comments instantly using integrated Google Translate.
+
+### 🎵 YouTube Music (YTM) Specialized
+- **🔮 Glassmorphic UI**: A complete visual overhaul with beautiful blur effects and sleek typography.
+- **🌈 Advanced Ambient Mode**: Dynamic aura effects that sync perfectly with album art colors.
+- **☕ Nonstop Playback**: Automatically bypasses "Continue watching?" prompts for uninterrupted listening.
+- **🎧 Audio-only Mode**: Toggle video off to save bandwidth and focus purely on the music.
+
+---
+
+## 🚀 Quick Installation
+
+### 1. Install a Userscript Manager
 - **Tampermonkey** (Recommended): [Chrome](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
-- **Violentmonkey**: [Chrome](https://chromewebstore.google.com/detail/violentmonkey/jinjacbljjnnnndkhlebbnbiomkhpnih)
+- **Violentmonkey**: [Chrome](https://chromewebstore.google.com/detail/violentmonkey/jinjacbljjnnnndkhlebbnbiomkhpnih) | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)
 
-### Step 2: Install the Script
-[![Install Script](https://img.shields.io/badge/Install-YouTube_Ultimate_Tools-red?style=flat-square&logo=tampermonkey)](https://greasyfork.org/scripts/576162/code/YouTube%20Ultimate%20Tools.user.js)
+### 2. Install the Script
+[![Install Script](https://img.shields.io/badge/Install_YouTube_Ultimate_Tools-FF0000?style=for-the-badge&logo=tampermonkey&logoColor=white)](https://greasyfork.org/scripts/576162/code/YouTube%20Ultimate%20Tools.user.js)
 
 ---
 
-## 🛠️ Development (For Contributors)
+## 🛠️ Development & Contribution
 
-This project has been modernized with a **Node.js** workflow and a **Modular Structure**.
+Built with a modern **Node.js** modular workflow for maximum performance and maintainability.
 
-### Project Structure
-- `src/core/`: Metadata, Initialization, and State management.
-- `src/utils/`: Helper functions and API parsers.
-- `src/ui/`: Themes, Styles, and Menu components.
-- `src/features/`: Specialized modules (Dislikes, Downloads, Visualizer, etc.).
-- `src/main/`: Core logic manager and DOM observers.
+### 📁 Project Architecture
+- `src/core/`: Metadata, state management, and lifecycle hooks.
+- `src/ui/`: Glassmorphic components, CSS-in-JS, and layout managers.
+- `src/features/`: Feature-specific modules (Downloads, Dislikes, Visualizers, etc.).
+- `src/main/`: Core logic manager, DOM observers, and script assembly.
+- `src/utils/`: High-performance utilities and API wrappers.
 
-### Getting Started
-1. Clone the repository.
-2. Install dependencies:
+### ⚙️ Workflow
+1. **Clone & Setup**:
    ```bash
+   git clone https://github.com/akari310/youtube-tools.git
+   cd youtube-tools
    npm install
    ```
-3. Build the project:
+2. **Build**:
    ```bash
    npm run build
    ```
-   *This generates `youtube-tools.user.js` and a minified version.*
-
-4. Submit a Pull Request:
-   - Create a new branch for your feature.
-   - Push your changes and open a PR on GitHub for review.
+   *Outputs: `youtube-tools.user.js` and production-ready minified builds.*
 
 ---
 
 ## 📜 Credits
 
-Developed with ❤️ by:
-- [**Akari**](https://github.com/akari310) (Optimization & Enhancements)
-- [**DeveloperMDCM**](https://github.com/DeveloperMDCM) (Base Project & Core)
-- [**nvbangg**](https://github.com/nvbangg) (Nonstop & Audio Features)
+Crafted with passion by:
+- [**Akari**](https://github.com/akari310) — Lead Developer & UI Designer
+- [**DeveloperMDCM**](https://github.com/DeveloperMDCM) — Original Core Logic
+- [**nvbangg**](https://github.com/nvbangg) — Optimization & YTM Specialist
 
 ## 📄 License
 This project is licensed under the [GNU General Public License v3.0](LICENSE).
