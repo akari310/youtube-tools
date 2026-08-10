@@ -1663,6 +1663,7 @@
         }
 
         function draw() {
+            window.__ytToolsDraw = draw;
             if (parseFloat(canvas.style.opacity) <= 0) {
                 animationId = null;
                 return;
