@@ -64,6 +64,7 @@ class YTAmbilightWebGL {
                     style.textContent = `
                         ytmusic-player,
                         ytmusic-player #song-video,
+                        ytmusic-player .html5-video-player,
                         ytmusic-player .html5-video-container,
                         ytmusic-player #song-image,
                         ytmusic-player-page,
