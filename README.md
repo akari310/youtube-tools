@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.svg" alt="YouTube Ultimate Tools logo" width="84" height="84" />
+
 # YouTube Ultimate Tools
 
 **Downloads, ambient lighting, comment translation and 20+ toggles — for YouTube and YouTube Music, with separate settings for each.**
