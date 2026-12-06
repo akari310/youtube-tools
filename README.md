@@ -10,6 +10,9 @@
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/akari310/youtube-tools?style=for-the-badge)](https://github.com/akari310/youtube-tools)
 
+[![English](https://img.shields.io/badge/English-red?style=for-the-badge)](README.md)
+[![Tiếng Việt](https://img.shields.io/badge/Ti%E1%BA%BFng_Vi%E1%BB%87t-555555?style=for-the-badge)](README.vi.md)
+
 [**Install from Greasy Fork →**](https://greasyfork.org/scripts/576162/code/YouTube%20Ultimate%20Tools.user.js)
 
 </div>
